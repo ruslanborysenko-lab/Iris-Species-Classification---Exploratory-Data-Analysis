@@ -1,0 +1,48 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Large presentation files (not needed for GitHub portfolio)
+artykuł_final.html
+artykuł_irisy.ipynb
+artykuł_irisy.pdf
+prezentacja_iris.ipynb
+prezentacja_iris.slides.html
+prezentacja_iris slides.pdf
+email_podsumowanie_iris.txt
