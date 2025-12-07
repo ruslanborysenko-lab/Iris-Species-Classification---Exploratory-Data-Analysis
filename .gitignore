@@ -38,11 +38,4 @@ env/
 *~
 .DS_Store
 
-# Large presentation files (not needed for GitHub portfolio)
-artykuł_final.html
-artykuł_irisy.ipynb
-artykuł_irisy.pdf
-prezentacja_iris.ipynb
-prezentacja_iris.slides.html
-prezentacja_iris slides.pdf
-email_podsumowanie_iris.txt
+
